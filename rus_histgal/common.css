@@ -1,0 +1,99 @@
+:root {
+    --color-bg: #fff0de;
+    --color-text-main: #2b2a26;
+    --color-text-highlighted: #c64634;
+    --color-text-grave: #a71500;
+
+    --default-text-indent: 2em;
+}
+
+hr {
+    color: var(--color-text-highlighted)
+}
+
+body {
+    background-color: var(--color-bg);
+}
+
+p {
+    color: var(--color-text-main);
+    font-family: "Cormorant Garamond", serif;
+    font-style: normal;
+    font-weight: 500;
+
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+p.header {
+    text-align: center;
+}
+
+i, a {
+    color: var(--color-text-highlighted);
+}
+
+a {
+    text-decoration-line: none;
+}
+
+b {
+    color: var(--color-text-grave);
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--color-text-grave);
+    font-family: "Libertinus Serif", serif;
+    font-weight: 400;
+
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* mobile-specific style */
+@media screen and (width < 40em) {
+    p {
+        font-size: 1.4rem;
+    }
+
+    p.caption {
+        font-size: 1.2rem;
+        text-indent: 0;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2.5rem;
+    }
+
+    h3 {
+        font-size: 1.75rem;
+    }
+}
+
+/* desktop-specific style */
+@media screen and (width > 40em) {
+    p {
+        font-size: 1.5rem;
+    }
+
+    p.caption {
+        font-size: 1.2rem;
+        text-indent: 0;
+    }
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    h2 {
+        font-size: 3rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+}

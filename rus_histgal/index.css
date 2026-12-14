@@ -1,0 +1,111 @@
+hr {
+    margin-left: 30%;
+    margin-right: 30%;
+}
+
+.section {
+    margin-bottom: 4rem;
+    margin-top: 4rem;
+}
+
+h1 {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#introduction p {
+    text-indent: var(--default-text-indent);
+}
+
+#galery {
+    margin-bottom: 1rem;
+}
+
+#images {
+    display: block flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#images * {
+    min-width: 0;
+    min-height: 0;
+}
+
+.image {
+    flex: 0 1 auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 30vw;
+
+    box-shadow: 0rem 0rem 0px black;
+    transform: none;
+    transition:
+        box-shadow, 0.15s
+        transform, 0.15s
+}
+
+.image:hover > img {
+    cursor: pointer;
+    box-shadow: 0.15rem 0.15rem 10px black;
+    transform: scale(1.05, 1.05);
+    transition:
+        box-shadow, 0.15s
+        transform, 0.15s
+}
+
+a > div {
+    display: table-caption;
+    caption-side: bottom;
+
+    width: 100%;
+    text-align: center;
+}
+
+a > div > p {
+    text-decoration: none;
+    text-decoration-line: none;
+    color: var(--color-text-grave);
+}
+
+a > div > .name {
+    margin-top: 0.5rem;
+}
+
+a > div > .desc {
+    margin-top: 0.25rem;
+}
+
+/* mobile-specific style */
+@media screen and (width < 40em) {
+    #introduction {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .image img {
+        max-width: 80vw;
+    }
+}
+
+/* desktop-specific style */
+@media screen and (width > 40em) {
+    #introduction {
+        margin-left: 20%;
+        margin-right: 20%;
+    }
+
+    .image img {
+        max-width: 30vw;
+    }
+}
